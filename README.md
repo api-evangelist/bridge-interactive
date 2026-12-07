@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Bridge Interactive (a Zillow Group company) is a real-estate data-access platform that normalizes MLS listing data to RESO standards and serves it through the Bridge API. The Bridge Data Output platform exposes a proprietary RESTful Bridge Web API and a RESO-compliant RESO Web API (OData) for properties, members, offices, open houses, and media, all secured with a Bearer server token.
+Bridge Interactive, owned and operated by Zillow Group, is a technology company founded in 2006 that provides end‑to‑end real‑estate data software. It normalizes MLS listing data to RESO standards and offers both a proprietary RESTful Bridge Web API and a RESO‑compliant OData API for properties, members, offices, open houses, and media. The platform enables brokers and MLSs to access, manage, and distribute real‑estate data securely via bearer token authentication, supporting innovation and faster workflows for real‑estate professionals.
 
 **Areas:** Real Estate · MLS · RESO · Listings · Property Data
 
@@ -165,10 +165,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.bridgeinteractive.com)
 - [Documentation](https://bridgedataoutput.com/docs/platform/)
+- [Getting started](https://www.bridgeinteractive.com/developers/)
+- [API reference](https://www.bridgeinteractive.com/developers/bridge-api/)
+- [Privacy policy](https://www.bridgeinteractive.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 28.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.5** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -179,7 +182,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 11.9 |
 | Access clarity | 7.9 |
 
-**Agent readiness 18.6** — agent-aware
+**Agent readiness 20.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -202,6 +205,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
